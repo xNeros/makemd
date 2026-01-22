@@ -55,7 +55,7 @@
         "date-fns": "^2.29.3",
         "find-cache-dir": "^4.0.0",
         "localforage": "^1.10.0",
-        "lodash": "^4.17.21",
+        "lodash": "^4.17.23",
         "monkey-around": "^2.3.0",
         "preact": "^10.11.3",
         "range-analyzer": "^0.1.1-alpha.2",
